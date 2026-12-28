@@ -1,1 +1,11 @@
-# Add your project dependencies here
+streamlit
+pandas>=2
+plotly
+requests
+google-play-scraper
+transformers
+torch
+vaderSentiment
+reportlab
+matplotlib
+pytest
